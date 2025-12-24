@@ -8,48 +8,81 @@ import {
 
 export default function Contact() {
   return (
-    <Box sx={{ bgcolor: "#0d2137", width: "100%" }}>
-      <Container sx={{ py: 8 }}>
-        <Typography variant="h4" textAlign="center" mb={4} sx={{ color: "#4fc3f7" }}>
-          Reserve Your Table
+    <Box sx={{ bgcolor: "#020617", width: "100%" }}>
+      <Container sx={{ py: 10 }}>
+        <Typography
+          variant="h4"
+          textAlign="center"
+          mb={5}
+          sx={{ color: "#a855f7", fontWeight: "bold" }}
+        >
+          Contact Me
         </Typography>
 
-        <Box maxWidth={500} mx="auto">
-          <TextField 
-            fullWidth 
-            label="Your Name" 
-            margin="normal"
-            sx={{
-              '& .MuiOutlinedInput-root': { color: '#fff', '& fieldset': { borderColor: '#4fc3f7' } },
-              '& .MuiInputLabel-root': { color: '#90caf9' },
-            }}
-          />
-          <TextField 
-            fullWidth 
-            label="Email Address" 
-            margin="normal"
-            sx={{
-              '& .MuiOutlinedInput-root': { color: '#fff', '& fieldset': { borderColor: '#4fc3f7' } },
-              '& .MuiInputLabel-root': { color: '#90caf9' },
-            }}
-          />
+        <Box maxWidth={520} mx="auto">
           <TextField
             fullWidth
-            label="Special Requests"
+            label="Your Name"
+            margin="normal"
+            sx={{
+              "& .MuiOutlinedInput-root": {
+                color: "#e5e7eb",
+                "& fieldset": { borderColor: "#a855f7" },
+                "&:hover fieldset": { borderColor: "#a855f7" },
+                "&.Mui-focused fieldset": { borderColor: "#a855f7" },
+              },
+              "& .MuiInputLabel-root": { color: "#bae6fd" },
+            }}
+          />
+
+          <TextField
+            fullWidth
+            label="Email Address"
+            margin="normal"
+            sx={{
+              "& .MuiOutlinedInput-root": {
+                color: "#e5e7eb",
+                "& fieldset": { borderColor: "#a855f7" },
+                "&:hover fieldset": { borderColor: "#a855f7" },
+                "&.Mui-focused fieldset": { borderColor: "#a855f7" },
+              },
+              "& .MuiInputLabel-root": { color: "#bae6fd" },
+            }}
+          />
+
+          <TextField
+            fullWidth
+            label="Your Message"
             multiline
             rows={4}
             margin="normal"
             sx={{
-              '& .MuiOutlinedInput-root': { color: '#fff', '& fieldset': { borderColor: '#4fc3f7' } },
-              '& .MuiInputLabel-root': { color: '#90caf9' },
+              "& .MuiOutlinedInput-root": {
+                color: "#e5e7eb",
+                "& fieldset": { borderColor: "#a855f7" },
+                "&:hover fieldset": { borderColor: "#a855f7" },
+                "&.Mui-focused fieldset": { borderColor: "#a855f7" },
+              },
+              "& .MuiInputLabel-root": { color: "#bae6fd" },
             }}
           />
-          <Button 
-            fullWidth 
-            variant="contained" 
-            sx={{ mt: 2, bgcolor: "#4fc3f7", color: "#1e3a5f", fontWeight: "bold", "&:hover": { bgcolor: "#29b6f6" } }}
+
+          <Button
+            fullWidth
+            variant="contained"
+            sx={{
+              mt: 3,
+              py: 1.2,
+              bgcolor: "#a855f7",
+              color: "#020617",
+              fontWeight: "bold",
+              fontSize: "1rem",
+              "&:hover": {
+                bgcolor: "#a855f7",
+              },
+            }}
           >
-            Make Reservation
+            Send Message
           </Button>
         </Box>
       </Container>

@@ -1,4 +1,5 @@
-import { Box, Typography, Button } from "@mui/material";
+import { Box, Typography, Button, Stack } from "@mui/material";
+import { NavLink } from "react-router-dom";
 
 export default function Home() {
   return (
@@ -6,26 +7,92 @@ export default function Home() {
       sx={{
         minHeight: "90vh",
         display: "flex",
-        flexDirection: "column",
         justifyContent: "center",
         alignItems: "center",
-        textAlign: "center",
-        backgroundImage: "linear-gradient(rgba(30,58,95,0.85), rgba(30,58,95,0.85)), url(https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1920)",
-        backgroundSize: "cover",
-        backgroundPosition: "center",
-        color: "#fff",
+        px: 2,
+        background:
+          "linear-gradient(135deg, #020617 0%, #0f172a 50%, #020617 100%)",
+        color: "#e5e7eb",
       }}
     >
-      <Typography variant="h3" gutterBottom sx={{ color: "#4fc3f7", fontWeight: "bold" }}>
-        Fresh Seafood & Fine Dining
-      </Typography>
-      <Typography variant="h6" sx={{ mb: 4, maxWidth: "600px", fontWeight: 300 }}>
-        Dive into an ocean of flavors with our expertly crafted dishes.
-      </Typography>
+      <Box sx={{ maxWidth: "900px", textAlign: "center" }}>
+        <Typography
+          variant="h3"
+          sx={{
+            fontWeight: "bold",
+            mb: 2,
+            color: "#a855f7",
+          }}
+        >
+          Hi, I’m Ahmed 👋
+        </Typography>
 
-      <Button variant="contained" size="large" sx={{ bgcolor: "#4fc3f7", color: "#1e3a5f", fontWeight: "bold", "&:hover": { bgcolor: "#29b6f6" } }}>
-        View Our Menu
-      </Button>
+        <Typography
+          variant="h5"
+          sx={{
+            fontWeight: 500,
+            mb: 2,
+          }}
+        >
+          Frontend Developer
+        </Typography>
+
+        <Typography
+          variant="body1"
+          sx={{
+            maxWidth: "700px",
+            mx: "auto",
+            mb: 4,
+            color: "#cbd5f5",
+            lineHeight: 1.8,
+          }}
+        >
+          I build modern, responsive, and high-performance web applications
+          using React, Material UI, and modern JavaScript tools.
+        </Typography>
+
+        <Stack
+          direction={{ xs: "column", sm: "row" }}
+          spacing={2}
+          justifyContent="center"
+        >
+          <Button
+            component={NavLink}
+            to="/projects"
+            variant="contained"
+            size="large"
+            sx={{
+              bgcolor: "#a855f7",
+              fontWeight: "bold",
+              px: 4,
+              "&:hover": {
+                bgcolor: "#9333ea",
+              },
+            }}
+          >
+            View Projects
+          </Button>
+
+          <Button
+            component={NavLink}
+            to="/contact"
+            variant="outlined"
+            size="large"
+            sx={{
+              color: "#a855f7",
+              borderColor: "#a855f7",
+              fontWeight: "bold",
+              px: 4,
+              "&:hover": {
+                bgcolor: "rgba(168,85,247,0.1)",
+                borderColor: "#c084fc",
+              },
+            }}
+          >
+            Contact Me
+          </Button>
+        </Stack>
+      </Box>
     </Box>
   );
 }
